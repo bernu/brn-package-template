@@ -13,12 +13,12 @@
     },
     "autoload": {
         "psr-4": {
-            "Brn\\\\Category\\\\Package\\\\": "src/"
+            "Brn\\Category\\Package\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "Brn\\\\Category\\\\Package\\\\Tests\\\\": "tests/"
+            "Brn\\Category\\Package\\Tests\\": "tests/"
         }
     },
     "config": {

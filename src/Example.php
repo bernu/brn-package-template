@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Brn\\Category\\Package;
+namespace Brn\Category\Package;
 
 /**
  * Replace this example class with the package's actual implementation.
